@@ -1,0 +1,7 @@
+apiVersion: onepassword.com/v1
+kind: OnePasswordItem
+metadata:
+  name: test-item
+namespace: onepassword
+spec: 
+  itemPath: vaults/i3d5mrffrcvcvihe7opkxwpkgi/items/Test
